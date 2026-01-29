@@ -1,0 +1,8 @@
+{
+  "forecast_months": 3,
+  "average_window_months": 3,
+  "burn_rate_window_months": 3,
+  "expense_growth_threshold": 1.25,
+  "runway_risk_months": 3,
+  "volatility_threshold": 0.30
+}
